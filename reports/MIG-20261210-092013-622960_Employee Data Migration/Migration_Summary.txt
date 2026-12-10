@@ -1,0 +1,44 @@
+============================================================
+ERP DATA MIGRATION SUMMARY
+============================================================
+
+Migration ID: MIG-20261210-092013-622960
+Migration Name: Employee Data Migration
+Date: 2026-12-10 09:20:13
+Source ERP: ePromise
+Destination ERP: ERPNext
+Module: Employees
+
+------------------------------------------------------------
+INPUT AND OUTPUT FILES
+------------------------------------------------------------
+Source File: Not specified
+Destination Template: Not specified
+Output File: Not generated
+
+------------------------------------------------------------
+RECORD SUMMARY
+------------------------------------------------------------
+Total Records: 65
+Successful Records: 60
+Failed Records: 5
+Warnings: 0
+Duplicate Issues: 0
+
+------------------------------------------------------------
+MAPPING SUMMARY
+------------------------------------------------------------
+Mapping Errors: 0
+Mapping Warnings: 0
+Transformation Errors: 0
+
+------------------------------------------------------------
+FINAL STATUS
+------------------------------------------------------------
+VALIDATION_FAILED
+
+Note: This report describes migration preparation and validation.
+It does not independently confirm that records were imported
+into the destination ERP.
+
+============================================================
